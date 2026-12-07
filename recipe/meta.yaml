@@ -1,5 +1,5 @@
 {% set name = "libnvjitlink" %}
-{% set version = "13.5.37" %}
+{% set version = "13.5.79" %}
 {% set cuda_version = "13.5" %}
 {% set platform = "placeholder" %}  # [osx]
 {% set platform = "linux-x86_64" %}  # [linux64]
@@ -14,10 +14,10 @@
 {% set target_name = "arm64" %}  # [win and arm64]
 {% set extension = "tar.xz" %}  # [not win]
 {% set extension = "zip" %}  # [win]
-{% set sha256 = "0b864b178368f295f01d80a4744013833fe0a6beeb67e5390dcda1070dd91cdf" %}  # [linux64]
-{% set sha256 = "059a68dec254768b223b1a0d834eac085109ef5e564fb221d2a01d83933947a8" %}  # [aarch64]
-{% set sha256 = "534b030b7a5bd095e9b2b53e86a0d5b33a9aa81f378c853d5db85696918a1a91" %}  # [win64]
-{% set sha256 = "2a025b50ddb9a83e5da6031bfa0755fababe6062af254df84c95b5cfdb9eff36" %}  # [win and arm64]
+{% set sha256 = "a1e42017fcf530e351613c1a736e0e439685dd0dfb5731e19882cf428640d3f0" %}  # [linux64]
+{% set sha256 = "b579a1ffe53b7d948d5466789dd871f57085aec985c5af04e65710e379e865f9" %}  # [aarch64]
+{% set sha256 = "2a729f00bcee33e10ed0951d27a1d3da93fab573d3b4a292f8b8fed9628546e2" %}  # [win64]
+{% set sha256 = "5de05cb5636f0b524b504bfdc422435c87575364582fa350c8d616327cc74b8d" %}  # [win and arm64]
 
 package:
   name: {{ name|lower }}-split
